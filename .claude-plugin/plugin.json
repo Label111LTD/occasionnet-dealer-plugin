@@ -1,0 +1,15 @@
+{
+  "name": "occasionnet-dealer",
+  "version": "0.2.0",
+  "description": "Make posts, carousels and animated posts of your own stock in OccasionNet Dealer OS.",
+  "author": {
+    "name": "OccasionNet",
+    "url": "https://occasionnet.com"
+  },
+  "homepage": "https://occasionnet.com/for-business/connect-ai",
+  "keywords": [
+    "car dealer",
+    "social media",
+    "automotive"
+  ]
+}
